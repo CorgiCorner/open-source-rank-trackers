@@ -34,6 +34,11 @@ that project.
 - [Repository README](https://github.com/serpapi/serptrail#readme): Complete repository README
 - [Official repository documentation directory](https://github.com/serpapi/serptrail/tree/master/docs): All files in docs (DEVELOPMENT.md, PRODUCTION.md and RELEASE.md)
 
+### HeatmapSEO - evidence reviewed 2026-12-15
+
+- [Repository README](https://github.com/BennettBlackCode/heatmapseo#readme): Complete repository README
+- [Official documentation](https://heatmapseo.com/docs/): Complete single-page documentation
+
 ### Senkiu - evidence reviewed 2026-10-10
 
 - [Repository README](https://github.com/zft9xgy/senkiu#readme): Complete repository README
@@ -48,6 +53,8 @@ that project.
 - **SerpTrail - REST API:** No user-facing REST API is documented in the repository README or the complete official repository documentation directory. [Source reviewed](https://github.com/serpapi/serptrail/tree/master/docs).
 - **SerpTrail - MCP:** MCP is not documented in the repository README or the complete official repository documentation directory. [Source reviewed](https://github.com/serpapi/serptrail/tree/master/docs).
 - **SerpTrail - CLI:** An end-user CLI is not documented in the repository README or the complete official repository documentation directory. [Source reviewed](https://github.com/serpapi/serptrail/tree/master/docs).
+- **HeatmapSEO - REST API:** The official documentation states that there is no REST API yet and that the MCP server is the API. [Source reviewed](https://heatmapseo.com/docs/).
+- **HeatmapSEO - CLI:** An end-user CLI is not documented in the repository README or the official documentation. [Source reviewed](https://heatmapseo.com/docs/).
 - **Senkiu - REST API:** No user-facing REST API is documented in the complete repository README. [Source reviewed](https://github.com/zft9xgy/senkiu#readme).
 - **Senkiu - MCP:** MCP is not documented in the complete repository README. [Source reviewed](https://github.com/zft9xgy/senkiu#readme).
 - **Senkiu - CLI:** The README documents a deployment helper, but no general end-user CLI. [Source reviewed](https://github.com/zft9xgy/senkiu#getting-started).

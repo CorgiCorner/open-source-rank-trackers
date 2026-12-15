@@ -176,6 +176,81 @@ projects:
         value: 2026-03-27T03:55:09Z
         source: https://github.com/towfiqi/serpbear/releases/tag/v3.1.0
         verified_at: 2026-07-30
+  - name: HeatmapSEO
+    repository: BennettBlackCode/heatmapseo
+    website: https://heatmapseo.com
+    evidence_set:
+      - kind: readme
+        label: Repository README
+        source: https://github.com/BennettBlackCode/heatmapseo#readme
+        scope: Complete repository README
+        verified_at: 2026-12-15
+      - kind: documentation
+        label: Official documentation
+        source: https://heatmapseo.com/docs/
+        scope: Complete single-page documentation
+        verified_at: 2026-12-15
+    status:
+      value: active
+      source: https://github.com/BennettBlackCode/heatmapseo
+      verified_at: 2026-12-15
+    maturity:
+      value: Experimental
+      source: https://github.com/BennettBlackCode/heatmapseo/releases/tag/v1.0.0
+      verified_at: 2026-12-15
+    license:
+      server:
+        value: AGPL-3.0
+        source: https://github.com/BennettBlackCode/heatmapseo/blob/main/LICENSE
+        verified_at: 2026-12-15
+      clients:
+        value: AGPL-3.0 (same repository)
+        source: https://github.com/BennettBlackCode/heatmapseo/blob/main/LICENSE
+        verified_at: 2026-12-15
+    data_source:
+      value: BYOK (DataForSEO)
+      source: https://github.com/BennettBlackCode/heatmapseo#configuration
+      verified_at: 2026-12-15
+    features:
+      dashboard:
+        value: true
+        source: https://github.com/BennettBlackCode/heatmapseo#what-it-does
+        verified_at: 2026-12-15
+      rest_api:
+        value: false
+        source: https://heatmapseo.com/docs/
+        verified_at: 2026-12-15
+        note: The official documentation states that there is no REST API yet and that the MCP server is the API.
+      mcp:
+        value: true
+        source: https://github.com/BennettBlackCode/heatmapseo#mcp-and-agents
+        verified_at: 2026-12-15
+      cli:
+        value: unknown
+        source: https://heatmapseo.com/docs/
+        verified_at: 2026-12-15
+        note: An end-user CLI is not documented in the repository README or the official documentation.
+    metrics:
+      stars:
+        value: 34
+        source: https://github.com/BennettBlackCode/heatmapseo
+        verified_at: 2026-12-15
+      last_commit:
+        value: 2026-12-15T02:30:18Z
+        source: https://github.com/BennettBlackCode/heatmapseo/commit/993baf63063b76c04ae80bd7af9a5ad46b901507
+        verified_at: 2026-12-15
+      archived:
+        value: false
+        source: https://github.com/BennettBlackCode/heatmapseo
+        verified_at: 2026-12-15
+      created_at:
+        value: 2026-12-10T20:06:48Z
+        source: https://github.com/BennettBlackCode/heatmapseo
+        verified_at: 2026-12-15
+      latest_release:
+        value: 2026-12-14T21:15:01Z
+        source: https://github.com/BennettBlackCode/heatmapseo/releases/tag/v1.0.0
+        verified_at: 2026-12-15
   - name: SerpTrail
     repository: serpapi/serptrail
     website: https://github.com/serpapi/serptrail
